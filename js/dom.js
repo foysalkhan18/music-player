@@ -1,0 +1,20 @@
+// Cache DOM elements once instead of querying them repeatedly.
+export const elements = {
+  wrapper: document.querySelector(".wrapper"),
+  musicImage: document.querySelector(".img-area img"),
+  musicName: document.querySelector(".song-details .name"),
+  musicArtist: document.querySelector(".song-details .artist"),
+  audio: document.querySelector("#main-audio"),
+  playPauseButton: document.querySelector(".play-pause"),
+  previousButton: document.querySelector("#prev"),
+  nextButton: document.querySelector("#next"),
+  repeatButton: document.querySelector("#repeat-plist"),
+  progressArea: document.querySelector(".progress-area"),
+  progressBar: document.querySelector(".progress-bar"),
+  currentTime: document.querySelector(".timer .current"),
+  duration: document.querySelector(".timer .duration"),
+  playlist: document.querySelector(".music-list"),
+  playlistItems: document.querySelector(".music-list ul"),
+  openPlaylistButton: document.querySelector("#more-music"),
+  closePlaylistButton: document.querySelector("#close"),
+};

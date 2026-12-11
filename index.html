@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Music Player</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <main class="wrapper">
+      <header class="top-bar">
+        <span class="material-icons" aria-hidden="true">expand_more</span>
+        <span>Now Playing</span>
+        <span class="material-icons" aria-hidden="true">more_horiz</span>
+      </header>
+
+      <div class="img-area">
+        <img src="" alt="Current song cover" />
+      </div>
+
+      <section class="song-details" aria-live="polite">
+        <p class="name"></p>
+        <p class="artist"></p>
+      </section>
+
+      <section class="progress-section" aria-label="Song progress">
+        <div
+          class="progress-area"
+          role="slider"
+          aria-label="Seek through song"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="0"
+          tabindex="0"
+        >
+          <div class="progress-bar"></div>
+        </div>
+        <div class="timer">
+          <span class="current">0:00</span>
+          <span class="duration">0:00</span>
+        </div>
+        <audio id="main-audio" preload="metadata"></audio>
+      </section>
+
+      <div class="controls">
+        <button id="repeat-plist" class="icon-button" type="button" title="Playlist looped" aria-label="Change playback mode">repeat</button>
+        <button id="prev" class="icon-button skip-button" type="button" aria-label="Previous song">skip_previous</button>
+        <button class="play-pause" type="button" aria-label="Play">
+          <span class="material-icons">play_arrow</span>
+        </button>
+        <button id="next" class="icon-button skip-button" type="button" aria-label="Next song">skip_next</button>
+        <button id="more-music" class="icon-button" type="button" aria-label="Open music list">queue_music</button>
+      </div>
+
+      <section class="music-list" aria-label="Music list">
+        <header class="header">
+          <div class="row">
+            <span class="material-icons" aria-hidden="true">queue_music</span>
+            <span>Music list</span>
+          </div>
+          <button id="close" class="icon-button close-button" type="button" aria-label="Close music list">close</button>
+        </header>
+        <ul></ul>
+      </section>
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

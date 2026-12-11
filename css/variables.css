@@ -1,0 +1,15 @@
+:root {
+  --pink: #ff74a4;
+  --violet: #9f6ea3;
+  --lightblack: #333;
+  --white: #fff;
+  --darkwhite: #cecaca;
+  --pinkshadow: #ffcbdd;
+  --lightshadow: rgba(0, 0, 0, 0.15);
+  --page-background: #f7f7f9;
+  --track-background: #f0f0f0;
+  --border-color: #e5e5e5;
+  --player-width: 380px;
+  --player-radius: 15px;
+  --transition: 0.25s ease;
+}
