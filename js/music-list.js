@@ -43,10 +43,22 @@ export const allMusic = [
     audio: "Bunny_Girl--AKASAKI",
   },
   {
+    name: "Chikatto Chika Chika",
+    artist: "Konomi Kohara",
+    image: "Chikatto_Chika_Chika--Konomi_Kohara",
+    audio: "Chikatto_Chika_Chika--Konomi_Kohara",
+  },
+  {
     name: "Dango Daikazoku",
     artist: "chata",
     image: "Dango_Daikazoku--chata",
     audio: "Dango_Daikazoku--chata",
+  },
+  {
+    name: "DARK ARIA ᐸLV2ᐳ",
+    artist: "Hiroyuki SAWANO",
+    image: "DARK_ARIA_ᐸLV2ᐳ--Hiroyuki_SAWANO",
+    audio: "DARK_ARIA_ᐸLV2ᐳ--Hiroyuki_SAWANO",
   },
   {
     name: "Dream lantern",
@@ -91,6 +103,12 @@ export const allMusic = [
     audio: "Hikarunara--Goose_house",
   },
   {
+    name: "I Really Want to Stay at Your House",
+    artist: "Rosa Walton",
+    image: "I_Really_Want_to_Stay_at_Your_House--Rosa_Walton",
+    audio: "I_Really_Want_to_Stay_at_Your_House--Rosa_Walton",
+  },
+  {
     name: "idol",
     artist: "YOASOBI",
     image: "idol--YOASOBI",
@@ -115,6 +133,12 @@ export const allMusic = [
     audio: "Kakumei_Dōchū--AiNA_THE_END",
   },
   {
+    name: "Kamado Tanjirou no Uta",
+    artist: "cv. Akano",
+    image: "Kamado_Tanjirou_no_Uta--cv._Akano",
+    audio: "Kamado_Tanjirou_no_Uta--cv._Akano",
+  },
+  {
     name: "Kamisama Hajimemashita",
     artist: "Hanae",
     image: "Kamisama_Hajimemashita--Hanae",
@@ -125,6 +149,12 @@ export const allMusic = [
     artist: "Aimer",
     image: "Kataomoi--Aimer",
     audio: "Kataomoi--Aimer",
+  },
+  {
+    name: "Lemon",
+    artist: "Kenshi Yonezu",
+    image: "Lemon--Kenshi_Yonezu",
+    audio: "Lemon--Kenshi_Yonezu",
   },
   {
     name: "Michishirube",
