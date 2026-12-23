@@ -1,10 +1,22 @@
 // Keep all song information in this file.
 export const allMusic = [
   {
+    name: "A Cruel Angel's Thesis",
+    artist: "Yoko Takahashi",
+    image: "A_Cruel_Angel's_Thesis--Yoko_Takahashi",
+    audio: "A_Cruel_Angel's_Thesis--Yoko_Takahashi",
+  },
+  {
     name: "Again",
     artist: "YUI",
     image: "Again--YUI",
     audio: "Again--YUI",
+  },
+  {
+    name: "Akuma no Ko",
+    artist: "Ai Higuchi",
+    image: "Akuma_no_Ko--Ai_Higuchi",
+    audio: "Akuma_no_Ko--Ai_Higuchi",
   },
   {
     name: "Always with me ~ ghibli",
@@ -73,7 +85,7 @@ export const allMusic = [
     audio: "Fukashigi_no_KARTE--Mai_Sakurajima",
   },
   {
-    name: "Grand_Escape (feat. Toko Miura)",
+    name: "Grand Escape (feat. Toko Miura)",
     artist: "Radwimps",
     image: "Grand_Escape_(feat._Toko_Miura)--Radwimps",
     audio: "Grand_Escape_(feat._Toko_Miura)--Radwimps",
