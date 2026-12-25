@@ -25,6 +25,12 @@ export const allMusic = [
     audio: "always_with_me~ghibli--Toru",
   },
   {
+    name: "Ao no Sumika",
+    artist: "Tatsuya Kitani",
+    image: "Ao_no_Sumika--Tatsuya_Kitani",
+    audio: "Ao_no_Sumika--Tatsuya_Kitani",
+  },
+  {
     name: "Aoi Shiori",
     artist: "Galileo Galilei",
     image: "Aoi_Shiori--Galileo_Galilei",
@@ -127,6 +133,12 @@ export const allMusic = [
     audio: "idol--YOASOBI",
   },
   {
+    name: "Inferno",
+    artist: "Mrs.GREEN APPLE",
+    image: "Inferno--Mrs.GREEN_APPLE",
+    audio: "Inferno--Mrs.GREEN_APPLE",
+  },
+  {
     name: "IRIS OUT",
     artist: "Kenshi Yonezu",
     image: "IRIS_OUT--Kenshi_Yonezu",
@@ -163,10 +175,22 @@ export const allMusic = [
     audio: "Kataomoi--Aimer",
   },
   {
+    name: "Kawaki wo Ameku",
+    artist: "Minami",
+    image: "Kawaki_wo_Ameku--Minami",
+    audio: "Kawaki_wo_Ameku--Minami",
+  },
+  {
     name: "Lemon",
     artist: "Kenshi Yonezu",
     image: "Lemon--Kenshi_Yonezu",
     audio: "Lemon--Kenshi_Yonezu",
+  },
+  {
+    name: "Love Dramatic",
+    artist: "Masayuki Suzuki",
+    image: "Love_Dramatic--Masayuki_Suzuki",
+    audio: "Love_Dramatic--Masayuki_Suzuki",
   },
   {
     name: "Michishirube",
@@ -257,6 +281,12 @@ export const allMusic = [
     artist: "KANA-BOON",
     image: "Silhouette--KANA-BOON",
     audio: "Silhouette--KANA-BOON",
+  },
+  {
+    name: "Sparkle",
+    artist: "RADWIMPS",
+    image: "Sparkle--RADWIMPS",
+    audio: "Sparkle--RADWIMPS",
   },
   {
     name: "Sukidakara",
