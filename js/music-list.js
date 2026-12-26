@@ -91,6 +91,12 @@ export const allMusic = [
     audio: "Fukashigi_no_KARTE--Mai_Sakurajima",
   },
   {
+    name: "Gakuen Tengoku",
+    artist: "Sumire Uesaka",
+    image: "Gakuen_Tengoku--Sumire_Uesaka",
+    audio: "Gakuen_Tengoku--Sumire_Uesaka",
+  },
+  {
     name: "Grand Escape (feat. Toko Miura)",
     artist: "Radwimps",
     image: "Grand_Escape_(feat._Toko_Miura)--Radwimps",
@@ -173,6 +179,12 @@ export const allMusic = [
     artist: "Aimer",
     image: "Kataomoi--Aimer",
     audio: "Kataomoi--Aimer",
+  },
+  {
+    name: "Kawaikute Gomen",
+    artist: "Sumire Uesaka",
+    image: "Kawaikute_Gomen--Sumire_Uesaka",
+    audio: "Kawaikute_Gomen--Sumire_Uesaka",
   },
   {
     name: "Kawaki wo Ameku",
